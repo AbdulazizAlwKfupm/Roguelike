@@ -28,7 +28,7 @@ Explore randomly generated boards, collect food, break obstacles, and fight enem
 | Input | Action |
 |---|---|
 | W, A, S, D / Arrow keys | Move or interact with an adjacent obstacle or enemy |
-| Enter | Restart after game over |
+
 
 Movement uses Unity's Input System.
 
